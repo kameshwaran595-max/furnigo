@@ -9,14 +9,38 @@
     {
       "id": "chair-1",
       "description": "A minimalist wooden chair with a comfortable cushion.",
-      "imageUrl": "https://images.unsplash.com/photo-1692129984970-a5172b88e030?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzY5Njk2ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1592078615290-033ee584e267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzY5NzE4MjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "minimalist chair"
+    },
+    {
+      "id": "chair-1-gallery-1",
+      "description": "A side view of the minimalist wooden chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzY5NzE4MjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist chair side"
+    },
+    {
+      "id": "chair-1-gallery-2",
+      "description": "Close up of the wood grain on the minimalist chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1580480072061-86ff17556948?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzY5NzE4MjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chair wood grain"
     },
     {
       "id": "sofa-1",
       "description": "A plush three-seater sofa in a neutral beige color.",
-      "imageUrl": "https://images.unsplash.com/photo-1759722665629-29df6ee4f9a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWlnZSUyMHNvZmF8ZW58MHx8fHwxNzY5Njk2ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540574163026-643ea20ade25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWlnZSUyMHNvZmF8ZW58MHx8fHwxNzY5NzE4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "beige sofa"
+    },
+    {
+      "id": "sofa-1-gallery-1",
+      "description": "A beige sofa in a well-lit living room setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWlnZSUyMHNvZmF8ZW58MHx8fHwxNzY5NzE4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beige sofa living"
+    },
+    {
+      "id": "sofa-1-gallery-2",
+      "description": "Close up of the fabric on the beige sofa.",
+      "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiZWlnZSUyMHNvZmF8ZW58MHx8fHwxNzY5NzE4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sofa fabric texture"
     },
     {
       "id": "table-1",
@@ -25,16 +49,52 @@
       "imageHint": "coffee table"
     },
     {
+      "id": "table-1-gallery-1",
+      "description": "Top down view of the oak coffee table.",
+      "imageUrl": "https://images.unsplash.com/photo-1594237936189-9a73dec52d12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjB0YWJsZXxlbnwwfHx8fDE3Njk2NTYxNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "table top view"
+    },
+    {
+      "id": "table-1-gallery-2",
+      "description": "Detail shot of the metal legs of the coffee table.",
+      "imageUrl": "https://images.unsplash.com/photo-1611267433315-745e73a21e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8Y29mZmVlJTIwdGFibGV8ZW58MHx8fHwxNzY5NzE4MzQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "table metal leg"
+    },
+    {
       "id": "lamp-1",
       "description": "A sleek floor lamp with an adjustable head.",
       "imageUrl": "https://images.unsplash.com/photo-1638189311070-d4e5dcc86902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbG9vciUyMGxhbXB8ZW58MHx8fHwxNzY5NTk3Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "floor lamp"
     },
     {
+      "id": "lamp-1-gallery-1",
+      "description": "The floor lamp illuminating a cozy reading corner.",
+      "imageUrl": "https://images.unsplash.com/photo-1594454397931-2527b6170668?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbG9vciUyMGxhbXB8ZW58MHx8fHwxNzY5NTk3Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lamp reading corner"
+    },
+    {
+      "id": "lamp-1-gallery-2",
+      "description": "A close-up of the lamp's adjustable head.",
+      "imageUrl": "https://images.unsplash.com/photo-1543944644-5bae7c13b632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmbG9vciUyMGxhbXB8ZW58MHx8fHwxNzY5NTk3Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lamp head detail"
+    },
+    {
       "id": "bookshelf-1",
       "description": "An industrial-style bookshelf with wooden shelves and a metal frame.",
-      "imageUrl": "https://images.unsplash.com/photo-1765728614529-4749706523d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmR1c3RyaWFsJTIwYm9va3NoZWxmfGVufDB8fHx8MTc2OTY5NjgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594851143217-1af64b85750d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwYm9va3NoZWxmfGVufDB8fHx8MTc2OTY5NjgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "industrial bookshelf"
+    },
+    {
+      "id": "bookshelf-1-gallery-1",
+      "description": "The industrial bookshelf styled with books and plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1610443224349-92f293a5b035?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbmR1c3RyaWFsJTIwYm9va3NoZWxmfGVufDB8fHx8MTc2OTY5NjgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bookshelf styled"
+    },
+    {
+      "id": "bookshelf-1-gallery-2",
+      "description": "A detail shot of the bookshelf's metal frame and wood shelves.",
+      "imageUrl": "https://images.unsplash.com/photo-1765728614529-4749706523d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmR1c3RyaWFsJTIwYm9va3NoZWxmfGVufDB8fHx8MTc2OTY5NjgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bookshelf frame"
     },
     {
       "id": "bed-1",
@@ -43,16 +103,52 @@
       "imageHint": "queen bed"
     },
     {
+      "id": "bed-1-gallery-1",
+      "description": "The queen bed with pillows and a duvet in a cozy bedroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxxdWVlbiUyMGJlZHxlbnwwfHx8fDE3Njk2OTY4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy bedroom"
+    },
+    {
+      "id": "bed-1-gallery-2",
+      "description": "A close up of the tufted headboard fabric.",
+      "imageUrl": "https://images.unsplash.com/photo-1613665833434-e1370752a65d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0dWZ0ZWQlMjBoZWFkYm9hcmR8ZW58MHx8fHwxNzY5NzE4NDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tufted headboard"
+    },
+    {
       "id": "chair-2",
       "description": "An elegant armchair with velvet upholstery.",
       "imageUrl": "https://images.unsplash.com/photo-1667160044131-75b9171727c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWx2ZXQlMjBhcm1jaGFpcnxlbnwwfHx8fDE3Njk2MDIyMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "velvet armchair"
     },
     {
+      "id": "chair-2-gallery-1",
+      "description": "The velvet armchair from an angle.",
+      "imageUrl": "https://images.unsplash.com/photo-1586071891962-f4a43a411a3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2ZWx2ZXQlMjBhcm1jaGFpcnxlbnwwfHx8fDE3Njk2MDIyMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "velvet armchair angle"
+    },
+    {
+      "id": "chair-2-gallery-2",
+      "description": "Close up shot of the green velvet texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1619551187093-f4a9b4352554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ZWx2ZXQlMjB0ZXh0dXJlfGVufDB8fHx8MTc2OTcxODQ4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "velvet texture"
+    },
+    {
       "id": "table-2",
       "description": "A rustic dining table that seats six.",
       "imageUrl": "https://images.unsplash.com/photo-1636138388621-258a72ecb07e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGluaW5nJTIwdGFibGV8ZW58MHx8fHwxNzY5NjE0MzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dining table"
+    },
+    {
+      "id": "table-2-gallery-1",
+      "description": "A dining table set for a meal.",
+      "imageUrl": "https://images.unsplash.com/photo-1554104707-a76b270e4bbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaW5pbmclMjB0YWJsZXxlbnwwfHx8fDE3Njk2MTQzNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dining table set"
+    },
+    {
+      "id": "table-2-gallery-2",
+      "description": "Detail of the rustic wood on the dining table.",
+      "imageUrl": "https://images.unsplash.com/photo-1601639739433-2e75612341e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxydXN0aWMlMjB3b29kJTIwdGFibGV8ZW58MHx8fHwxNzY5NzE4NTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic wood"
     }
   ]
 }
