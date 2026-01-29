@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stylish and modern living room with a comfortable sofa and elegant decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc2OTYzMDI4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern living room"
+    },
+    {
+      "id": "chair-1",
+      "description": "A minimalist wooden chair with a comfortable cushion.",
+      "imageUrl": "https://images.unsplash.com/photo-1692129984970-a5172b88e030?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzY5Njk2ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist chair"
+    },
+    {
+      "id": "sofa-1",
+      "description": "A plush three-seater sofa in a neutral beige color.",
+      "imageUrl": "https://images.unsplash.com/photo-1759722665629-29df6ee4f9a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWlnZSUyMHNvZmF8ZW58MHx8fHwxNzY5Njk2ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beige sofa"
+    },
+    {
+      "id": "table-1",
+      "description": "A modern coffee table made of oak and metal.",
+      "imageUrl": "https://images.unsplash.com/photo-1605774337664-7a846e9cdf17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29mZmVlJTIwdGFibGV8ZW58MHx8fHwxNzY5NjU2MTc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee table"
+    },
+    {
+      "id": "lamp-1",
+      "description": "A sleek floor lamp with an adjustable head.",
+      "imageUrl": "https://images.unsplash.com/photo-1638189311070-d4e5dcc86902?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmbG9vciUyMGxhbXB8ZW58MHx8fHwxNzY5NTk3Njk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floor lamp"
+    },
+    {
+      "id": "bookshelf-1",
+      "description": "An industrial-style bookshelf with wooden shelves and a metal frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1765728614529-4749706523d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbmR1c3RyaWFsJTIwYm9va3NoZWxmfGVufDB8fHx8MTc2OTY5NjgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial bookshelf"
+    },
+    {
+      "id": "bed-1",
+      "description": "A queen-sized bed with a tufted headboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1560449752-ac541afdd6b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxxdWVlbiUyMGJlZHxlbnwwfHx8fDE3Njk2OTY4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "queen bed"
+    },
+    {
+      "id": "chair-2",
+      "description": "An elegant armchair with velvet upholstery.",
+      "imageUrl": "https://images.unsplash.com/photo-1667160044131-75b9171727c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWx2ZXQlMjBhcm1jaGFpcnxlbnwwfHx8fDE3Njk2MDIyMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "velvet armchair"
+    },
+    {
+      "id": "table-2",
+      "description": "A rustic dining table that seats six.",
+      "imageUrl": "https://images.unsplash.com/photo-1636138388621-258a72ecb07e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGluaW5nJTIwdGFibGV8ZW58MHx8fHwxNzY5NjE0MzQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dining table"
+    }
+  ]
 }
